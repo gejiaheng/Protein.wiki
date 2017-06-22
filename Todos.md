@@ -1,5 +1,6 @@
 - Implement Android AccountManager
 - Download shots
+- Integrate [square/leakcanary](https://github.com/square/leakcanary)
 - Improve usage of [airbnb/epoxy](https://github.com/airbnb/epoxy)
 - Shared element transition of images
 - Use Chrome custom tab to open all links
