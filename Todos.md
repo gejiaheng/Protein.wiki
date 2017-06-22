@@ -1,0 +1,16 @@
+- Implement Android AccountManager
+- Download shots
+- Improve usage of [airbnb/epoxy](https://github.com/airbnb/epoxy)
+- Shared element transition of images
+- Use Chrome custom tab to open all links
+- Firebase
+- Animations
+- Instant App
+- Accessibility
+- New features of Android N ([Android 7.0 Nougat](https://developer.android.com/about/versions/nougat/index.html))
+  - Multi-window support
+  - App Shotcuts
+- New features of Android O ([Android O Features and APIs](https://developer.android.com/preview/api-overview.html))
+  - Adaptive icons
+- Test
+  - Integrate [airbnb/okreplay](https://github.com/airbnb/okreplay)
