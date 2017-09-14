@@ -1,4 +1,4 @@
-- Implement Android AccountManager
+- Implement Android AccountManager :negative_squared_cross_mark:
 - Download shots
 - Integrate [square/leakcanary](https://github.com/square/leakcanary) :heavy_check_mark: 
 - Improve usage of [airbnb/epoxy](https://github.com/airbnb/epoxy)
